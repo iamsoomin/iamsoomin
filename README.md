@@ -6,8 +6,3 @@ a desk voice device and a smart-glasses app.
 Projects are private while in development. Demos available on request.
 
 📫 [LinkedIn](https://linkedin.com/in/soominchon)
-
-
-
-
-
